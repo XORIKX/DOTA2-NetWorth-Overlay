@@ -1,0 +1,80 @@
+[
+ {
+  "name": "Лотос",
+  "short": "Лотос",
+  "kind": "lotus",
+  "positions": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "warn": 15,
+  "first": 180,
+  "every": 180
+ },
+ {
+  "name": "Водяные руны",
+  "short": "Вода",
+  "kind": "rune",
+  "positions": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "warn": 20,
+  "at": [
+   120,
+   240
+  ]
+ },
+ {
+  "name": "Руна силы",
+  "short": "Сила",
+  "kind": "rune",
+  "positions": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "warn": 20,
+  "first": 360,
+  "every": 120
+ },
+ {
+  "name": "Святилище мудрости",
+  "short": "Висдом",
+  "kind": "wisdom",
+  "positions": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "warn": 30,
+  "first": 420,
+  "every": 420
+ },
+ {
+  "name": "Торментор",
+  "short": "Торментор",
+  "kind": "tormentor",
+  "positions": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "warn": 30,
+  "at": [
+   900
+  ]
+ }
+]

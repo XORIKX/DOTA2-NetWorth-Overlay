@@ -1,0 +1,437 @@
+{
+ "invisible": {
+  "heroes": [
+   "Riki",
+   "Bounty Hunter",
+   "Clinkz",
+   "Nyx Assassin",
+   "Weaver",
+   "Invoker"
+  ],
+  "items": [
+   {
+    "item": "item_dust",
+    "positions": [
+     4,
+     5
+    ],
+    "reason": "проявляет невидимость"
+   },
+   {
+    "item": "item_ward_sentry",
+    "positions": [
+     4,
+     5
+    ],
+    "reason": "обзор на невидимых"
+   },
+   {
+    "item": "item_gem",
+    "positions": [
+     1,
+     2,
+     3
+    ],
+    "reason": "постоянный обзор на невидимых"
+   }
+  ],
+  "skills": {
+   "Riki": "Cloak and Dagger",
+   "Bounty Hunter": "Shadow Walk, Track",
+   "Clinkz": "Skeleton Walk",
+   "Nyx Assassin": "Vendetta",
+   "Weaver": "Shukuchi",
+   "Invoker": "Ghost Walk"
+  }
+ },
+ "physical": {
+  "heroes": [
+   "Phantom Assassin",
+   "Windranger",
+   "Troll Warlord",
+   "Ursa",
+   "Juggernaut",
+   "Sven",
+   "Drow Ranger",
+   "Faceless Void",
+   "Monkey King",
+   "Lifestealer"
+  ],
+  "items": [
+   {
+    "item": "item_ghost",
+    "positions": [
+     4,
+     5
+    ],
+    "reason": "защита от ударов с руки"
+   },
+   {
+    "item": "item_heavens_halberd",
+    "positions": [
+     3
+    ],
+    "reason": "обезоруживает керри"
+   },
+   {
+    "item": "item_assault",
+    "positions": [
+     3
+    ],
+    "reason": "броня против физического урона"
+   }
+  ],
+  "skills": {
+   "Phantom Assassin": "Coup de Grace",
+   "Windranger": "Focus Fire",
+   "Troll Warlord": "Fervor, Battle Trance",
+   "Ursa": "Fury Swipes, Enrage",
+   "Juggernaut": "Blade Dance, Omnislash",
+   "Sven": "God's Strength, Great Cleave",
+   "Drow Ranger": "Marksmanship",
+   "Faceless Void": "Time Lock",
+   "Monkey King": "Jingu Mastery",
+   "Lifestealer": "Feast"
+  }
+ },
+ "evasion": {
+  "heroes": [
+   "Phantom Assassin",
+   "Windranger"
+  ],
+  "items": [
+   {
+    "item": "item_monkey_king_bar",
+    "positions": [
+     1,
+     2,
+     3
+    ],
+    "reason": "пробивает уклонение"
+   }
+  ],
+  "skills": {
+   "Phantom Assassin": "Blur",
+   "Windranger": "Windrun"
+  }
+ },
+ "illusions": {
+  "heroes": [
+   "Phantom Lancer",
+   "Naga Siren",
+   "Chaos Knight",
+   "Terrorblade"
+  ],
+  "items": [
+   {
+    "item": "item_crimson_guard",
+    "positions": [
+     3
+    ],
+    "reason": "режет урон иллюзий по команде"
+   },
+   {
+    "item": "item_shivas_guard",
+    "positions": [
+     3
+    ],
+    "reason": "урон по площади"
+   },
+   {
+    "item": "item_mjollnir",
+    "positions": [
+     1,
+     2
+    ],
+    "reason": "цепная молния по иллюзиям"
+   },
+   {
+    "item": "item_bfury",
+    "positions": [
+     1
+    ],
+    "reason": "рубит иллюзии по площади"
+   }
+  ],
+  "skills": {
+   "Phantom Lancer": "Doppelganger, Juxtapose",
+   "Naga Siren": "Mirror Image",
+   "Chaos Knight": "Phantasm",
+   "Terrorblade": "Conjure Image"
+  }
+ },
+ "healing": {
+  "heroes": [
+   "Huskar",
+   "Morphling",
+   "Alchemist",
+   "Necrophos",
+   "Lifestealer",
+   "Dazzle",
+   "Oracle",
+   "Io",
+   "Warlock",
+   "Witch Doctor"
+  ],
+  "items": [
+   {
+    "item": "item_spirit_vessel",
+    "positions": [
+     3,
+     4,
+     5
+    ],
+    "reason": "режет лечение"
+   },
+   {
+    "item": "item_shivas_guard",
+    "positions": [
+     3
+    ],
+    "reason": "режет лечение вокруг"
+   },
+   {
+    "item": "item_skadi",
+    "positions": [
+     1,
+     2
+    ],
+    "reason": "режет лечение и замедляет"
+   }
+  ],
+  "skills": {
+   "Huskar": "Berserker's Blood",
+   "Morphling": "Attribute Shift (сила)",
+   "Alchemist": "Chemical Rage",
+   "Necrophos": "Death Pulse, Ghost Shroud",
+   "Lifestealer": "Feast",
+   "Dazzle": "Shadow Wave",
+   "Oracle": "Purifying Flames, False Promise",
+   "Io": "Tether",
+   "Warlock": "Shadow Word",
+   "Witch Doctor": "Voodoo Restoration"
+  }
+ },
+ "magic": {
+  "heroes": [
+   "Zeus",
+   "Skywrath Mage",
+   "Leshrac",
+   "Lina",
+   "Lion",
+   "Tinker",
+   "Queen of Pain",
+   "Puck"
+  ],
+  "items": [
+   {
+    "item": "item_pipe",
+    "positions": [
+     3
+    ],
+    "reason": "защита команды от магии"
+   },
+   {
+    "item": "item_glimmer_cape",
+    "positions": [
+     4,
+     5
+    ],
+    "reason": "сопротивление магии союзнику"
+   },
+   {
+    "item": "item_black_king_bar",
+    "positions": [
+     1,
+     2
+    ],
+    "reason": "защита от магии"
+   }
+  ],
+  "skills": {
+   "Zeus": "Arc Lightning, Thundergod's Wrath",
+   "Skywrath Mage": "Arcane Bolt, Mystic Flare",
+   "Leshrac": "Diabolic Edict, Pulse Nova",
+   "Lina": "Dragon Slave, Light Strike Array",
+   "Lion": "Earth Spike",
+   "Tinker": "Laser",
+   "Queen of Pain": "Scream Of Pain, Sonic Wave",
+   "Puck": "Illusory Orb, Waning Rift"
+  }
+ },
+ "elusive": {
+  "heroes": [
+   "Storm Spirit",
+   "Anti-Mage",
+   "Queen of Pain",
+   "Ember Spirit",
+   "Puck",
+   "Void Spirit",
+   "Weaver"
+  ],
+  "items": [
+   {
+    "item": "item_sheepstick",
+    "positions": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "reason": "мгновенно останавливает"
+   },
+   {
+    "item": "item_orchid",
+    "positions": [
+     1,
+     2,
+     3
+    ],
+    "reason": "немота не даёт сбежать"
+   },
+   {
+    "item": "item_rod_of_atos",
+    "positions": [
+     4,
+     5
+    ],
+    "reason": "приковывает на месте"
+   }
+  ],
+  "skills": {
+   "Storm Spirit": "Ball Lightning",
+   "Anti-Mage": "Blink",
+   "Queen of Pain": "Blink",
+   "Ember Spirit": "Fire Remnant",
+   "Puck": "Phase Shift, Illusory Orb",
+   "Void Spirit": "Astral Step",
+   "Weaver": "Shukuchi, Time Lapse"
+  }
+ },
+ "diver": {
+  "heroes": [
+   "Juggernaut",
+   "Lifestealer",
+   "Ursa",
+   "Slardar",
+   "Spirit Breaker",
+   "Sven",
+   "Troll Warlord"
+  ],
+  "items": [
+   {
+    "item": "item_force_staff",
+    "positions": [
+     4,
+     5
+    ],
+    "reason": "разорвать дистанцию"
+   }
+  ],
+  "skills": {
+   "Juggernaut": "Blade Fury, Omnislash",
+   "Lifestealer": "Rage",
+   "Ursa": "Earthshock, Overpower",
+   "Slardar": "Guardian Sprint",
+   "Spirit Breaker": "Charge of Darkness",
+   "Sven": "Warcry",
+   "Troll Warlord": "Battle Trance"
+  }
+ },
+ "big_disable": {
+  "heroes": [
+   "Enigma",
+   "Witch Doctor",
+   "Crystal Maiden",
+   "Magnus",
+   "Tidehunter"
+  ],
+  "items": [
+   {
+    "item": "item_black_king_bar",
+    "positions": [
+     1,
+     2,
+     3
+    ],
+    "reason": "не попасть под контроль и сбить ульту"
+   },
+   {
+    "item": "item_glimmer_cape",
+    "positions": [
+     4,
+     5
+    ],
+    "reason": "спасти союзника от урона ульты"
+   }
+  ],
+  "skills": {
+   "Enigma": "Black Hole",
+   "Witch Doctor": "Death Ward",
+   "Crystal Maiden": "Freezing Field",
+   "Magnus": "Reverse Polarity",
+   "Tidehunter": "Ravage"
+  }
+ },
+ "target_ult": {
+  "heroes": [
+   "Doom",
+   "Lion",
+   "Lina",
+   "Legion Commander",
+   "Bane",
+   "Batrider",
+   "Beastmaster"
+  ],
+  "items": [
+   {
+    "item": "item_sphere",
+    "positions": [
+     1,
+     2
+    ],
+    "reason": "блокирует направленное заклинание"
+   },
+   {
+    "item": "item_lotus_orb",
+    "positions": [
+     3
+    ],
+    "reason": "отражает заклинание и снимает эффекты"
+   }
+  ],
+  "skills": {
+   "Doom": "Doom",
+   "Lion": "Finger of Death",
+   "Lina": "Laguna Blade",
+   "Legion Commander": "Duel",
+   "Bane": "Fiend's Grip",
+   "Batrider": "Flaming Lasso",
+   "Beastmaster": "Primal Roar"
+  }
+ },
+ "passive": {
+  "heroes": [
+   "Bristleback",
+   "Huskar",
+   "Spectre",
+   "Phantom Assassin"
+  ],
+  "items": [
+   {
+    "item": "item_silver_edge",
+    "positions": [
+     1,
+     2
+    ],
+    "reason": "отключает пассивные способности"
+   }
+  ],
+  "skills": {
+   "Bristleback": "Bristleback",
+   "Huskar": "Berserker's Blood",
+   "Spectre": "Dispersion",
+   "Phantom Assassin": "Blur"
+  }
+ }
+}
